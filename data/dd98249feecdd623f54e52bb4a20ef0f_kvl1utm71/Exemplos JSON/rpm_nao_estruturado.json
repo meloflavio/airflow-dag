@@ -1,0 +1,123 @@
+{
+  "resourceType": "Bundle",
+  "meta": {
+    "lastUpdated": "2022-03-04T14:59:51.283-03:00"
+  },
+  "identifier": {
+    "system": "http://www.saude.gov.br/fhir/r4/NamingSystem/BRRNDS-10302910000182A",
+    "value": "1234567890"
+  },
+  "type": "document",
+  "timestamp": "2022-03-04T14:59:51.244-03:00",
+  "entry": [
+    {
+      "fullUrl": "urn:uuid:transient-0",
+      "resource": {
+        "resourceType": "Composition",
+        "meta": {
+          "profile": [
+            "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRRegistroPrescricaoMedicamento"
+          ]
+        },
+        "status": "final",
+        "type": {
+          "coding": [
+            {
+              "system": "http://www.saude.gov.br/fhir/r4/CodeSystem/BRTipoDocumento",
+              "code": "RPM"
+            }
+          ]
+        },
+        "subject": {
+          "identifier": {
+            "system": "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0",
+            "value": "712176901347489"
+          }
+        },
+        "date": "2022-03-04T14:59:51-03:00",
+        "author": [
+          {
+            "identifier": {
+              "system": "http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0",
+              "value": "6156002"
+            }
+          }
+        ],
+        "title": "Registro de Prescrição de Medicamento",
+        "section": [
+          {
+            "entry": [
+              {
+                "reference": "urn:uuid:transient-1"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:transient-1",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "meta": {
+          "profile": [
+            "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRPrescricaoMedicamento"
+          ]
+        },
+        "status": "completed",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.saude.gov.br/fhir/r4/CodeSystem/BRDadoAusenteOuDesconhecido",
+              "code": "no-medication-info"
+            }
+          ]
+        },
+        "subject": {
+          "identifier": {
+            "system": "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0",
+            "value": "712176901347489"
+          }
+        },
+        "authoredOn": "2022-03-04",
+        "requester": {
+          "identifier": {
+            "system": "http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0",
+            "value": "6156002"
+          }
+        },
+        "recorder": {
+          "identifier": {
+            "system": "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRProfissional-1.0",
+            "value": "162338254590005"
+          }
+        },
+        "note": [
+          {
+            "authorString": "Dr. Getúlio",
+            "time": "2022-03-04",
+            "text": "Medicamento necessário para tratamento da febre devido à gripe."
+          }
+        ],
+        "dosageInstruction": [
+          {
+            "patientInstruction": "Tomar uma vez ao dia via oral.",
+            "text": "Uso interno. 1) Ciprofloxacino 500mg - 14 comprimidos. Tomar 1 (um) comprimido, por via oral (pela boca), a cada 12 (doze) horas (às 8hs da manhã e às 20h da noite), por 7 (sete) dias.",
+            "route": {
+              "coding": [
+                {
+                  "system": "http://www.saude.gov.br/fhir/r4/CodeSystem/BRViaAdministracao",
+                  "code": "0"
+                }
+              ]
+            },
+            "maxDosePerAdministration": {
+              "value": 0
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,1149 @@
+{
+  "resourceType": "Bundle",
+  "identifier": {
+    "system": "http://www.saude.gov.br/fhir/r4/NamingSystem/BRRNDS-1",
+    "value": "4629213170263-312915-F461111112-IF46111112M312915.EUT-82313"
+  },
+  "type": "document",
+  "timestamp": "2022-05-09T18:11:19.005486Z",
+  "meta": {
+    "lastUpdated": "2022-05-09T18:11:18.946402Z"
+  },
+  "entry": [
+    {
+      "fullUrl": "urn:uuid:transient-0",
+      "resource": {
+        "resourceType": "Composition",
+        "meta": {
+          "lastUpdated": "2022-05-09T17:28:34.132629Z",
+          "profile": [
+            "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRRegistroAtendimentoClinico"
+          ]
+        },
+        "status": "final",
+        "type": {
+          "coding": [
+            {
+              "system": "http://www.saude.gov.br/fhir/r4/CodeSystem/BRTipoDocumento",
+              "code": "RAC"
+            }
+          ]
+        },
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://www.saude.gov.br/fhir/r4/CodeSystem/BRModalidadeAssistencial",
+                "code": "04"
+              }
+            ]
+          }
+        ],
+        "subject": {
+          "identifier": {
+            "system": "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0",
+            "value": "819217217061851"
+          }
+        },
+        "date": "2022-05-09",
+        "author": [
+          {
+            "identifier": {
+              "system": "http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0",
+              "value": "3191384"
+            }
+          }
+        ],
+        "title": "Registro de Atendimento Clínico",
+        "section": [
+          {
+            "entry": [
+              {
+                "reference": "urn:uuid:transient-1"
+              }
+            ]
+          },
+          {
+            "entry": [
+              {
+                "reference": "urn:uuid:transient-2"
+              }
+            ]
+          },
+          {
+            "entry": [
+              {
+                "reference": "urn:uuid:transient-3"
+              }
+            ]
+          },
+          {
+            "entry": [
+              {
+                "reference": "urn:uuid:transient-6"
+              }
+            ]
+          },
+          {
+            "entry": [
+              {
+                "reference": "urn:uuid:transient-7"
+              }
+            ]
+          },
+          {
+            "entry": [
+              {
+                "reference": "urn:uuid:transient-8"
+              }
+            ]
+          },
+          {
+            "entry": [
+              {
+                "reference": "urn:uuid:transient-9"
+              }
+            ]
+          },
+          {
+            "entry": [
+              {
+                "reference": "urn:uuid:transient-10"
+              }
+            ]
+          },
+          {
+            "entry": [
+              {
+                "reference": "urn:uuid:transient-11"
+              }
+            ]
+          },
+          {
+            "entry": [
+              {
+                "reference": "urn:uuid:transient-12"
+              }
+            ]
+          },
+          {
+            "entry": [
+              {
+                "reference": "urn:uuid:transient-13"
+              }
+            ]
+          },
+          {
+            "entry": [
+              {
+                "reference": "urn:uuid:transient-14"
+              }
+            ]
+          },
+          {
+            "entry": [
+              {
+                "reference": "urn:uuid:transient-15"
+              }
+            ]
+          },
+          {
+            "entry": [
+              {
+                "reference": "urn:uuid:transient-16"
+              }
+            ]
+          },
+          {
+            "entry": [
+              {
+                "reference": "urn:uuid:transient-17"
+              }
+            ]
+          },
+          {
+            "entry": [
+              {
+                "reference": "urn:uuid:transient-18"
+              }
+            ]
+          },
+          {
+            "entry": [
+              {
+                "reference": "urn:uuid:transient-20"
+              }
+            ]
+          },
+          {
+            "entry": [
+              {
+                "reference": "urn:uuid:transient-21"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:transient-1",
+      "resource": {
+        "resourceType": "Encounter",
+        "meta": {
+          "lastUpdated": "2022-05-09T17:31:16.551205Z",
+          "profile": [
+            "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRContatoAssistencial-1.0"
+          ]
+        },
+        "status": "finished",
+        "class": {
+          "system": "http://www.saude.gov.br/fhir/r4/CodeSystem/BRModalidadeAssistencial",
+          "code": "04"
+        },
+        "priority": {
+          "coding": [
+            {
+              "system": "http://www.saude.gov.br/fhir/r4/CodeSystem/BRCaraterAtendimento",
+              "code": "01"
+            }
+          ]
+        },
+        "subject": {
+          "identifier": {
+            "system": "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0",
+            "value": "819217217061851"
+          }
+        },
+        "participant": [
+          {
+            "type": [
+              {
+                "coding": [
+                  {
+                    "system": "http://www.saude.gov.br/fhir/r4/CodeSystem/BRResponsabilidadeParticipante",
+                    "code": "solicitante"
+                  }
+                ]
+              }
+            ],
+            "individual": {
+              "identifier": {
+                "system": "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRProfissional-1.0",
+                "value": "815113499149874"
+              }
+            },
+            "extension": [
+              {
+                "url": "http://www.saude.gov.br/fhir/r4/StructureDefinition/BROcupacao-1.0",
+                "valueCodeableConcept": {
+                  "coding": [
+                    {
+                      "system": "http://www.saude.gov.br/fhir/r4/CodeSystem/BRCBO",
+                      "code": "223505"
+                    }
+                  ]
+                }
+              },
+              {
+                "url": "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIdentificacaoEquipe-1.0",
+                "valueInteger": 2
+              }
+            ]
+          }
+        ],
+        "period": {
+          "start": "2022-04-09",
+          "end": "2022-05-09"
+        },
+        "reasonReference": [
+          {
+            "reference": "urn:uuid:transient-4"
+          }
+        ],
+        "diagnosis": [
+          {
+            "condition": {
+              "reference": "urn:uuid:transient-2"
+            },
+            "use": {
+              "coding": [
+                {
+                  "system": "http://www.saude.gov.br/fhir/r4/CodeSystem/BRPapelProblemaDiagnostico",
+                  "code": "NAD"
+                }
+              ]
+            },
+            "rank": 1
+          },
+          {
+            "condition": {
+              "extension": [
+                {
+                  "url": "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRFinanciamento-1.0",
+                  "valueCodeableConcept": {
+                    "coding": [
+                      {
+                        "system": "http://www.saude.gov.br/fhir/r4/CodeSystem/BRFinanciamento",
+                        "code": "01"
+                      }
+                    ]
+                  }
+                }
+              ],
+              "reference": "urn:uuid:transient-3"
+            }
+          }
+        ],
+        "hospitalization": {
+          "admitSource": {
+            "coding": [
+              {
+                "system": "http://www.saude.gov.br/fhir/r4/CodeSystem/BRProcedencia",
+                "code": "99"
+              }
+            ]
+          },
+          "dischargeDisposition": {
+            "coding": [
+              {
+                "system": "http://www.saude.gov.br/fhir/r4/CodeSystem/BRMotivoDesfecho",
+                "code": "06"
+              }
+            ]
+          },
+          "extension": [
+            {
+              "url": "http://www.saude.gov.br/fhir/r4/StructureDefinition/BROutrasInformacoes",
+              "valueAnnotation": {
+                "text": "Paciente se queixando da presença de sangue na saliva.",
+                "time": "2022-05-09"
+              }
+            }
+          ]
+        },
+        "location": [
+          {
+            "location": {
+              "reference": "urn:uuid:transient-5"
+            }
+          }
+        ],
+        "serviceProvider": {
+          "identifier": {
+            "system": "http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0",
+            "value": "3191384"
+          }
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:transient-2",
+      "resource": {
+        "resourceType": "Condition",
+        "meta": {
+          "lastUpdated": "2022-05-09T17:37:55.000322Z",
+          "profile": [
+            "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRProblemaDiagnostico"
+          ]
+        },
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active"
+            }
+          ]
+        },
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+                "code": "encounter-diagnosis"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://www.saude.gov.br/fhir/r4/CodeSystem/BRCID10",
+              "code": "I859"
+            }
+          ]
+        },
+        "subject": {
+          "identifier": {
+            "system": "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0",
+            "value": "819217217061851"
+          }
+        },
+        "note": [
+          {
+            "text": "Varizes esofagianas sem sangramento."
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:transient-3",
+      "resource": {
+        "resourceType": "Procedure",
+        "meta": {
+          "lastUpdated": "2022-05-09T17:39:08.701859Z",
+          "profile": [
+            "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRProcedimentoRealizado-1.0"
+          ]
+        },
+        "identifier": [
+          {
+            "type": {
+              "coding": [
+                {
+                  "system": "http://www.saude.gov.br/fhir/r4/CodeSystem/BRTipoIdentificador",
+                  "code": "AUTH"
+                }
+              ]
+            },
+            "value": "462921313170263"
+          }
+        ],
+        "status": "completed",
+        "code": {
+          "coding": [
+            {
+              "system": "http://www.saude.gov.br/fhir/r4/CodeSystem/BRTabelaSUS",
+              "code": "0301010048"
+            }
+          ]
+        },
+        "subject": {
+          "identifier": {
+            "system": "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0",
+            "value": "819217217061851"
+          }
+        },
+        "performedDateTime": "2022-05-09",
+        "performer": [
+          {
+            "function": {
+              "coding": [
+                {
+                  "system": "http://www.saude.gov.br/fhir/r4/CodeSystem/BRCBO",
+                  "code": "223605"
+                }
+              ]
+            },
+            "actor": {
+              "identifier": {
+                "system": "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRProfissional-1.0",
+                "value": "815113499149874"
+              }
+            },
+            "onBehalfOf": {
+              "identifier": {
+                "system": "http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0",
+                "value": "3191384"
+              }
+            },
+            "extension": [
+              {
+                "url": "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIdentificacaoEquipe-1.0",
+                "valueInteger": 2
+              }
+            ]
+          }
+        ],
+        "extension": [
+          {
+            "url": "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRQuantidade-1.0",
+            "valuePositiveInt": 23
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:transient-4",
+      "resource": {
+        "resourceType": "Observation",
+        "meta": {
+          "lastUpdated": "2022-05-09T17:37:55.000322Z",
+          "profile": [
+            "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRObservacaoDescritiva-1.0"
+          ]
+        },
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "https://loinc.org/",
+              "code": "48767-8"
+            }
+          ]
+        },
+        "subject": {
+          "identifier": {
+            "system": "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0",
+            "value": "819217217061851"
+          }
+        },
+        "issued": "2022-05-09T17:39:08.701859Z",
+        "valueString": "Varizes esofagianas sem sangramento."
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:transient-5",
+      "resource": {
+        "resourceType": "Location",
+        "meta": {
+          "lastUpdated": "2022-05-09T17:37:55.000322Z",
+          "profile": [
+            "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRLocalAtendimento-1.0"
+          ]
+        },
+        "status": "active",
+        "name": "Estabelecimento de saúde",
+        "mode": "kind"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:transient-6",
+      "resource": {
+        "resourceType": "Observation",
+        "meta": {
+          "profile": [
+            "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRMedidaObservada"
+          ]
+        },
+        "extension": [
+          {
+            "url": "http://www.saude.gov.br/fhir/r4/StructureDefinition/BROrigemMedida",
+            "valueCodeableConcept": {
+              "coding": [
+                {
+                  "system": "https://loinc.org/",
+                  "code": "3137-7"
+                }
+              ]
+            }
+          }
+        ],
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "https://loinc.org/",
+              "code": "29463-7"
+            }
+          ]
+        },
+        "valueQuantity": {
+          "value": 1.83,
+          "system": "https://www.hl7.org/fhir/valueset-ucum-common.html",
+          "code": "m"
+        },
+        "method": {
+          "coding": [
+            {
+              "system": "https://loinc.org/",
+              "code": "LA11870-5"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:transient-7",
+      "resource": {
+        "resourceType": "Observation",
+        "meta": {
+          "profile": [
+            "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRMedidaObservada"
+          ]
+        },
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "https://loinc.org/",
+              "code": "8280-0"
+            }
+          ]
+        },
+        "valueQuantity": {
+          "value": 135.5,
+          "system": "https://www.hl7.org/fhir/valueset-ucum-common.html",
+          "code": "cm"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:transient-8",
+      "resource": {
+        "resourceType": "Observation",
+        "meta": {
+          "profile": [
+            "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRMedidaObservada"
+          ]
+        },
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "https://loinc.org/",
+              "code": "8665-2"
+            }
+          ]
+        },
+        "valueDateTime": "2022-05-23"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:transient-9",
+      "resource": {
+        "resourceType": "Observation",
+        "meta": {
+          "profile": [
+            "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRMedidaObservada"
+          ]
+        },
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "https://loinc.org/",
+              "code": "56832-9"
+            }
+          ]
+        },
+        "effectiveTiming": {
+          "code": {
+            "coding": [
+              {
+                "system": "http://www.saude.gov.br/fhir/r4/CodeSystem/BRFrequenciaUsoSubstancia",
+                "code": "uma-ou-duas"
+              }
+            ]
+          }
+        },
+        "valueCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.saude.gov.br/fhir/r4/CodeSystem/BRTipoSubstanciaUso",
+              "code": "alcool"
+            }
+          ]
+        },
+        "note": [
+          {
+            "text": "Uso ocasional de cannabis."
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:transient-10",
+      "resource": {
+        "resourceType": "Observation",
+        "meta": {
+          "profile": [
+            "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRMedidaObservada"
+          ]
+        },
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "https://loinc.org/",
+              "code": "11885-1"
+            }
+          ]
+        },
+        "valueQuantity": {
+          "value": 3.5,
+          "system": "https://www.hl7.org/fhir/valueset-ucum-common.html",
+          "code": "wk"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:transient-11",
+      "resource": {
+        "resourceType": "Observation",
+        "meta": {
+          "profile": [
+            "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRMedidaObservada"
+          ]
+        },
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "https://loinc.org/",
+              "code": "9843-4"
+            }
+          ]
+        },
+        "valueQuantity": {
+          "value": 45.5,
+          "system": "https://www.hl7.org/fhir/valueset-ucum-common.html",
+          "code": "cm"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:transient-12",
+      "resource": {
+        "resourceType": "Observation",
+        "meta": {
+          "profile": [
+            "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRMedidaObservada"
+          ]
+        },
+        "extension": [
+          {
+            "url": "http://www.saude.gov.br/fhir/r4/StructureDefinition/BROrigemMedida",
+            "valueCodeableConcept": {
+              "coding": [
+                {
+                  "system": "https://loinc.org/",
+                  "code": "3138-5"
+                }
+              ]
+            }
+          },
+          {
+            "url": "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRRoupasUsadasMedicao",
+            "valueCodeableConcept": {
+              "coding": [
+                {
+                  "system": "https://loinc.org/",
+                  "code": "LA11873-9"
+                }
+              ]
+            }
+          }
+        ],
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "https://loinc.org/",
+              "code": "29463-7"
+            }
+          ]
+        },
+        "valueQuantity": {
+          "value": 88.15,
+          "system": "https://www.hl7.org/fhir/valueset-ucum-common.html",
+          "code": "kg"
+        },
+        "method": {
+          "coding": [
+            {
+              "system": "https://loinc.org/",
+              "code": "LA11870-5"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:transient-13",
+      "resource": {
+        "resourceType": "Observation",
+        "meta": {
+          "profile": [
+            "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRMedidaObservada"
+          ]
+        },
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "https://loinc.org/",
+              "code": "8480-6"
+            }
+          ]
+        },
+        "valueQuantity": {
+          "value": 0.15,
+          "system": "https://www.hl7.org/fhir/valueset-ucum-common.html",
+          "code": "mm[Hg]"
+        },
+        "bodySite": {
+          "coding": [
+            {
+              "system": "http://www.saude.gov.br/fhir/r4/CodeSystem/BRLocalAfericao",
+              "code": "6"
+            }
+          ]
+        },
+        "method": {
+          "coding": [
+            {
+              "system": "https://loinc.org/",
+              "code": "LA11868-9"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:transient-14",
+      "resource": {
+        "resourceType": "Observation",
+        "meta": {
+          "profile": [
+            "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRMedidaObservada"
+          ]
+        },
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "https://loinc.org/",
+              "code": "11612-9"
+            }
+          ]
+        },
+        "valueQuantity": {
+          "value": 1
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:transient-15",
+      "resource": {
+        "resourceType": "Observation",
+        "meta": {
+          "profile": [
+            "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRMedidaObservada"
+          ]
+        },
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "https://loinc.org/",
+              "code": "11996-6"
+            }
+          ]
+        },
+        "valueQuantity": {
+          "value": 2
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:transient-16",
+      "resource": {
+        "resourceType": "Observation",
+        "meta": {
+          "profile": [
+            "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRMedidaObservada"
+          ]
+        },
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "https://loinc.org/",
+              "code": "11996-6"
+            }
+          ]
+        },
+        "valueCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.saude.gov.br/fhir/r4/CodeSystem/BRTipoAleitamentoMaterno",
+              "code": "predominante"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:transient-17",
+      "resource": {
+        "resourceType": "AllergyIntolerance",
+        "meta": {
+          "profile": [
+            "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRAlergiaReacaoAdversa-1.0"
+          ]
+        },
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+              "code": "active",
+              "display": "Active"
+            }
+          ]
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+              "code": "confirmed"
+            }
+          ]
+        },
+        "category": [
+          "food"
+        ],
+        "criticality": "low",
+        "code": {
+          "coding": [
+            {
+              "system": "http://www.saude.gov.br/fhir/r4/CodeSystem/BRImunobiologico",
+              "code": "2"
+            }
+          ],
+          "text": "SAT"
+        },
+        "patient": {
+          "identifier": {
+            "system": "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0",
+            "value": "819217217061851"
+          }
+        },
+        "onsetDateTime": "2022-06-01",
+        "note": [
+          {
+            "text": "Soro antitetânico"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:transient-18",
+      "resource": {
+        "resourceType": "Composition",
+        "meta": {
+          "profile": [
+            "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRRegistroPrescricaoMedicamento"
+          ]
+        },
+        "status": "final",
+        "type": {
+          "coding": [
+            {
+              "system": "http://www.saude.gov.br/fhir/r4/CodeSystem/BRTipoDocumento",
+              "code": "RPM"
+            }
+          ]
+        },
+        "subject": {
+          "identifier": {
+            "system": "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0",
+            "value": "819217217061851"
+          }
+        },
+        "date": "2022-03-04T14:59:51-03:00",
+        "author": [
+          {
+            "identifier": {
+              "system": "http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0",
+              "value": "3191384"
+            }
+          }
+        ],
+        "title": "Registro de Prescrição de Medicamento",
+        "section": [
+          {
+            "entry": [
+              {
+                "reference": "urn:uuid:transient-19"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:transient-19",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "meta": {
+          "profile": [
+            "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRPrescricaoMedicamento"
+          ]
+        },
+        "status": "completed",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.saude.gov.br/fhir/r4/CodeSystem/BRDadoAusenteOuDesconhecido",
+              "code": "no-medication-info"
+            }
+          ]
+        },
+        "subject": {
+          "identifier": {
+            "system": "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0",
+            "value": "819217217061851"
+          }
+        },
+        "authoredOn": "2022-03-04",
+        "requester": {
+          "identifier": {
+            "system": "http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0",
+            "value": "3191384"
+          }
+        },
+        "recorder": {
+          "identifier": {
+            "system": "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRProfissional-1.0",
+            "value": "815113499149874"
+          }
+        },
+        "note": [
+          {
+            "authorString": "Dr. Getúlio",
+            "time": "2022-03-04",
+            "text": "Medicamento necessário para tratamento da febre devido à gripe."
+          }
+        ],
+        "dosageInstruction": [
+          {
+            "patientInstruction": "Retornar em caso de piora.",
+            "text": "Uso interno. 1) Ciprofloxacino 500mg - 14 comprimidos. Tomar 1 (um) comprimido, por via oral (pela boca), a cada 12 (doze) horas (às 8hs da manhã e às 20h da noite), por 7 (sete) dias.",
+            "route": {
+              "coding": [
+                {
+                  "system": "http://www.saude.gov.br/fhir/r4/CodeSystem/BRViaAdministracao",
+                  "code": "0"
+                }
+              ]
+            },
+            "maxDosePerAdministration": {
+              "value": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:transient-20",
+      "resource": {
+        "resourceType": "CarePlan",
+        "meta": {
+          "profile": [
+            "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRPlanoCuidados-1.0"
+          ]
+        },
+        "status": "active",
+        "intent": "plan",
+        "description": "Repouso pós-medicação intramuscular",
+        "subject": {
+          "identifier": {
+            "system": "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0",
+            "value": "819217217061851"
+          }
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:transient-21",
+      "resource": {
+        "resourceType": "CarePlan",
+        "meta": {
+          "profile": [
+            "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRAtestado"
+          ]
+        },
+        "status": "active",
+        "intent": "plan",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://www.saude.gov.br/fhir/r4/CodeSystem/BRTipoDocumento",
+                "code": "ATM"
+              }
+            ]
+          }
+        ],
+        "subject": {
+          "identifier": {
+            "system": "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0",
+            "value": "819217217061851"
+          }
+        },
+        "addresses": [
+          {
+            "reference": "urn:uuid:transient-22"
+          }
+        ],
+        "activity": [
+          {
+            "detail": {
+              "status": "unknown",
+              "scheduledTiming": {
+                "event": [
+                  "2022-07-25T18:11:19.005486Z"
+                ],
+                "repeat": {
+                  "count": 1
+                }
+              },
+              "description": "Nada digno de nota."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:transient-22",
+      "resource": {
+        "resourceType": "Condition",
+        "meta": {
+          "lastUpdated": "2022-05-09T17:37:55.000322Z",
+          "profile": [
+            "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRCID10Avaliado-1.0"
+          ]
+        },
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active"
+            }
+          ]
+        },
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://www.saude.gov.br/fhir/r4/CodeSystem/BRCategoriaDiagnostico",
+                "code": "01",
+                "display": "Principal"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://www.saude.gov.br/fhir/r4/CodeSystem/BRCID10",
+              "code": "I859"
+            }
+          ]
+        },
+        "subject": {
+          "identifier": {
+            "system": "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0",
+            "value": "819217217061851"
+          }
+        },
+        "note": [
+          {
+            "text": "Varizes esofagianas sem sangramento."
+          }
+        ]
+      }
+    }
+  ]
+}
